@@ -1,0 +1,1 @@
+This is my mini project where i built a calculator where the basic calculations (addition, subtraction, multiplication,division) can be performed. i made it while i learning the intials and basics of javascript.
